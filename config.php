@@ -1,5 +1,5 @@
 <?php
-// Konfigurasi mengikuti pola class Database pada contoh SIAKAD Pak Yusuf.
+
 class Database {
     private $db = null;
     private $servername = "localhost";
